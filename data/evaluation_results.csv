@@ -1,0 +1,2 @@
+item_id,rouge1,rouge2,rougeL,bertscore_precision,bertscore_recall,bertscore_f1
+PRACTICE_001,0.3195,0.0719,0.2012,0.8074,0.8073,0.8073

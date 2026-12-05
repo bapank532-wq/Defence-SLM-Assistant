@@ -1,0 +1,47 @@
+{
+  "AoN": {
+    "expansion": "Acceptance of Necessity",
+    "context": "Defence procurement approval context",
+    "source_status": "VERIFY_IN_DAP_OR_PRIMARY_SOURCE"
+  },
+  "GSQR": {
+    "expansion": "General Staff Qualitative Requirements",
+    "context": "Defence equipment qualitative requirements",
+    "source_status": "VERIFY_IN_DAP_OR_PRIMARY_SOURCE"
+  },
+  "QR": {
+    "expansion": "Qualitative Requirements",
+    "context": "Procurement requirements; do not use civilian 'quick response' meaning in this context",
+    "source_status": "VERIFY_IN_DAP_OR_PRIMARY_SOURCE"
+  },
+  "ToT": {
+    "expansion": "Transfer of Technology",
+    "context": "Technology transfer in procurement",
+    "source_status": "VERIFY_IN_DAP_OR_PRIMARY_SOURCE"
+  },
+  "IDDM": {
+    "expansion": "Indigenously Designed, Developed and Manufactured",
+    "context": "Indian procurement category; verify exact official wording",
+    "source_status": "VERIFY_IN_DAP_OR_PRIMARY_SOURCE"
+  },
+  "RFI": {
+    "expansion": "Request for Information",
+    "context": "Procurement information-gathering stage",
+    "source_status": "VERIFY_IN_DAP_OR_PRIMARY_SOURCE"
+  },
+  "L1": {
+    "expansion": "Lowest (evaluated) bidder",
+    "context": "Tender evaluation context; distinguish from simply lowest quoted price",
+    "source_status": "VERIFY_IN_DAP_OR_PRIMARY_SOURCE"
+  },
+  "RFP": {
+    "expansion": "Request for Proposal",
+    "context": "Procurement/tender context",
+    "source_status": "VERIFY_IN_DAP_OR_PRIMARY_SOURCE"
+  },
+  "OEM": {
+    "expansion": "Original Equipment Manufacturer",
+    "context": "Manufacturer/supplier context",
+    "source_status": "VERIFY_IN_PRIMARY_SOURCE"
+  }
+}
