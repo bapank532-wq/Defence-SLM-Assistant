@@ -1,22 +1,42 @@
-
 import re
 from pypdf import PdfReader
 
 
-def extract_pdf_text(file_or_path):
+def extract_pdf_text(file_or_path, start_page=None, end_page=None):
     reader = PdfReader(file_or_path)
+
+    total_pages = len(reader.pages)
+    start = 1 if start_page is None else start_page
+    end = total_pages if end_page is None else end_page
+
+    if start < 1 or end > total_pages or start > end:
+        raise ValueError(
+            f"Invalid page range: {start}-{end}. "
+            f"PDF contains {total_pages} pages."
+        )
+
     pages = []
 
-    for page_num, page in enumerate(reader.pages, start=1):
+    for page_num in range(start, end + 1):
+        page = reader.pages[page_num - 1]
         raw = page.extract_text() or ""
 
         # Normalize common UTF-8 mojibake patterns
-        raw = raw.replace("â€˜", "‘")
-        raw = raw.replace("â€™", "’")
-        raw = raw.replace("â€œ", "“")
-        raw = raw.replace("â€\u009d", "”")
-        raw = raw.replace("â€“", "–")
-        raw = raw.replace("â€”", "—")
+        replacements = {
+            "Ã¢â‚¬Ëœ": "‘",
+            "Ã¢â‚¬â„¢": "’",
+            "Ã¢â‚¬Å“": "“",
+            "Ã¢â‚¬\u009d": "”",
+            "â€˜": "‘",
+            "â€™": "’",
+            "â€œ": "“",
+            "â€\u009d": "”",
+            "â€“": "–",
+            "â€”": "—",
+        }
+
+        for old, new in replacements.items():
+            raw = raw.replace(old, new)
 
         # Remove null characters and control characters
         raw = raw.replace("\x00", "")
@@ -26,6 +46,7 @@ def extract_pdf_text(file_or_path):
         paragraphs = re.split(r"\n\s*\n", raw)
 
         cleaned = []
+
         for paragraph in paragraphs:
             lines = [
                 re.sub(r"\s+", " ", line).strip()
