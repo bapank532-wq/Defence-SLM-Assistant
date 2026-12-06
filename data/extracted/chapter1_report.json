@@ -1,0 +1,14 @@
+{
+    "chapter": "Chapter I",
+    "total_words": 7051,
+    "total_characters": 46306,
+    "sections": {
+        "Aim": true,
+        "Scope": true,
+        "Definitions": true,
+        "Acquisition Categories": true,
+        "Indigenous Content": true
+    },
+    "quality_status": "Preliminary checks passed",
+    "training_approval": "Pending licence verification"
+}

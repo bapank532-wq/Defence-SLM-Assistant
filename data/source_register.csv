@@ -1,1 +1,2 @@
-source_name,url,download_date,licence_or_terms,filename,sha256,cleaning_notes,verification_status\n
+source_name,url,download_date,licence_or_terms,filename,sha256,cleaning_notes,verification_status
+Defence Acquisition Procedure 2020,https://www.ddpmod.gov.in/,2026-12-06,Pending verification,dap-2020-11-nov-21_0_0.pdf,988393E9426BF773B3D5D7A07AF88FB562791649C04A439214DEFCA0C6CD17D7,Chapter I extracted from PDF pages 12-30; raw text: data/extracted/chapter1_raw.txt; UTF-8 preliminary quality checks completed,Pending
